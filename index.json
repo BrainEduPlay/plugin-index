@@ -1,0 +1,141 @@
+{
+  "plugins": [
+    {
+      "id": "baza-classic",
+      "url": "https://raw.githubusercontent.com/BrainEduPlay/plugin-baza-classic/main/plugin.mjs",
+      "manifest": {
+        "id": "baza-classic",
+        "label": "Baza materiałów",
+        "description": "Przeglądaj i importuj materiały pogrupowane po kategoriach.",
+        "icon": "Book",
+        "defaultEnabled": true,
+        "repo": "https://github.com/BrainEduPlay/ep-BRAIN-QUEST/tree/main/src/plugins/baza-classic"
+      }
+    },
+    {
+      "id": "bielik-browser",
+      "url": "https://raw.githubusercontent.com/BrainEduPlay/plugin-bielik-browser/main/plugin.mjs",
+      "manifest": {
+        "id": "bielik-browser",
+        "label": "Bielik AI",
+        "description": "Polski model językowy Bielik 1.5B w przeglądarce (WebAssembly).",
+        "icon": "Bot",
+        "defaultEnabled": false,
+        "repo": "https://github.com/BrainEduPlay/ep-BRAIN-QUEST/tree/main/src/plugins/bielik-browser"
+      }
+    },
+    {
+      "id": "exam-classic",
+      "url": "https://raw.githubusercontent.com/BrainEduPlay/plugin-exam-classic/main/plugin.mjs",
+      "manifest": {
+        "id": "exam-classic",
+        "label": "Egzamin maturalny",
+        "description": "Tekst źródłowy + pytania otwarte z samooceną.",
+        "icon": "FileText",
+        "defaultEnabled": true,
+        "repo": "https://github.com/BrainEduPlay/ep-BRAIN-QUEST/tree/main/src/plugins/exam-classic"
+      }
+    },
+    {
+      "id": "landing",
+      "url": "https://raw.githubusercontent.com/BrainEduPlay/plugin-landing/main/plugin.mjs",
+      "manifest": {
+        "id": "landing",
+        "label": "Strona główna",
+        "description": "Strona startowa aplikacji.",
+        "icon": "Home",
+        "alwaysOn": true,
+        "defaultEnabled": true,
+        "repo": "https://github.com/BrainEduPlay/ep-BRAIN-QUEST/tree/main/src/plugins/landing"
+      }
+    },
+    {
+      "id": "map-3d",
+      "url": "https://raw.githubusercontent.com/BrainEduPlay/plugin-map-3d/main/plugin.mjs",
+      "manifest": {
+        "id": "map-3d",
+        "label": "Mapa 3D",
+        "description": "Interaktywna mapa wiedzy w 3D — powiązania między pojęciami.",
+        "icon": "Waypoints",
+        "defaultEnabled": true,
+        "repo": "https://github.com/BrainEduPlay/ep-BRAIN-QUEST/tree/main/src/plugins/map-3d"
+      }
+    },
+    {
+      "id": "profile",
+      "url": "https://raw.githubusercontent.com/BrainEduPlay/plugin-profile/main/plugin.mjs",
+      "manifest": {
+        "id": "profile",
+        "label": "Profil",
+        "description": "Ustawienia i zarządzanie pluginami.",
+        "icon": "Settings",
+        "alwaysOn": true,
+        "defaultEnabled": true,
+        "repo": "https://github.com/BrainEduPlay/ep-BRAIN-QUEST/tree/main/src/plugins/profile"
+      }
+    },
+    {
+      "id": "quest-adaptive",
+      "url": "https://raw.githubusercontent.com/BrainEduPlay/plugin-quest-adaptive/main/plugin.mjs",
+      "manifest": {
+        "id": "quest-adaptive",
+        "label": "Adaptacyjny",
+        "description": "System sugeruje na podstawie Twoich wyników — uczy tam gdzie jesteś najsłabszy.",
+        "icon": "Brain",
+        "group": "quest",
+        "defaultEnabled": false,
+        "repo": "https://github.com/BrainEduPlay/ep-BRAIN-QUEST/tree/main/src/plugins/quest-adaptive"
+      }
+    },
+    {
+      "id": "quest-linear",
+      "url": "https://raw.githubusercontent.com/BrainEduPlay/plugin-quest-linear/main/plugin.mjs",
+      "manifest": {
+        "id": "quest-linear",
+        "label": "Ścieżka liniowa",
+        "description": "Narzucona kolejność materiałów — krok po kroku od początku do końca.",
+        "icon": "Route",
+        "group": "quest",
+        "defaultEnabled": false,
+        "repo": "https://github.com/BrainEduPlay/ep-BRAIN-QUEST/tree/main/src/plugins/quest-linear"
+      }
+    },
+    {
+      "id": "quest-milestones",
+      "url": "https://raw.githubusercontent.com/BrainEduPlay/plugin-quest-milestones/main/plugin.mjs",
+      "manifest": {
+        "id": "quest-milestones",
+        "label": "Kamienie milowe",
+        "description": "Wolna kolejność, bramki postępu — odkryj 80% zanim przejdziesz do egzaminu.",
+        "icon": "Flag",
+        "group": "quest",
+        "defaultEnabled": true,
+        "repo": "https://github.com/BrainEduPlay/ep-BRAIN-QUEST/tree/main/src/plugins/quest-milestones"
+      }
+    },
+    {
+      "id": "reader-classic",
+      "url": "https://raw.githubusercontent.com/BrainEduPlay/plugin-reader-classic/main/plugin.mjs",
+      "manifest": {
+        "id": "reader-classic",
+        "label": "Slajdy",
+        "description": "Materiał podzielony na slajdy z discovery i checkpointami.",
+        "icon": "BookOpen",
+        "defaultEnabled": true,
+        "repo": "https://github.com/BrainEduPlay/ep-BRAIN-QUEST/tree/main/src/plugins/reader-classic"
+      }
+    },
+    {
+      "id": "sidebar-discovery",
+      "url": "https://raw.githubusercontent.com/BrainEduPlay/plugin-sidebar-discovery/main/plugin.mjs",
+      "manifest": {
+        "id": "sidebar-discovery",
+        "label": "Odkryte terminy",
+        "description": "Panel boczny z odkrytymi terminami i kontekstami w czytniku.",
+        "icon": "Sparkles",
+        "defaultEnabled": true,
+        "repo": "https://github.com/BrainEduPlay/ep-BRAIN-QUEST/tree/main/src/plugins/sidebar-discovery"
+      }
+    }
+  ]
+}
